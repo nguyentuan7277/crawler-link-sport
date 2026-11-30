@@ -1,12 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 10:30:06 30/11/2026
+## Cập nhật lúc: 11:00:06 30/11/2026
 
-#EXTINF:-1 tvg-id="cctv_1651508_chuoikem" tvg-name="Cruz Azul vs Leon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_131434_fbad589d.png" group-title="Chuối TV" start-time="1796007600",Cruz Azul vs Leon - Chuối Kem [FHD] — VĐQG Mexico
+#EXTINF:-1 tvg-id="cctv_1651508_chuoikem" tvg-name="Cruz Azul vs Leon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_131434_fbad589d.png" group-title="Chuối TV" start-time="1796007600",Cruz Azul vs Leon - Chuối Kem [HD1] — VĐQG Mexico
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_997230_chuoilua" tvg-name="Lavie Tây Ninh vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20251007_195306_687862cf.png" home-logo="https://media.chuoichientv.net/media/20251007_195306_687862cf.png" away-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Chuối TV" start-time="1796022000",Lavie Tây Ninh vs Quân Đội - Chuối Lửa [FHD] — Bóng Chuyền Đại Hội
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -138,11 +138,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MTM0OTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmQ
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk3MzI2MDg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om54eDkxY3FuaWxjZ295dW8wam9janZ1Zw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cola_9gkl6s6xpglfmkx" tvg-name="Golden State Warriors vs Los Angeles Clippers" tvg-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80" home-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80" away-logo="https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80" group-title="Cola TV" start-time="1796002200",Golden State Warriors vs Los Angeles Clippers - BLV TARZAAN — Hiệp hội Bóng rổ Quốc gia
-#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://live05.wecile.app/live/56998120.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cola_ndkzysnp65zfx73" tvg-name="Sacramento Kings vs Minnesota Timberwolves" tvg-logo="https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80" home-logo="https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80" away-logo="https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80" group-title="Cola TV" start-time="1796004000",Sacramento Kings vs Minnesota Timberwolves - BLV ROCKSTAR — Hiệp hội Bóng rổ Quốc gia
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
