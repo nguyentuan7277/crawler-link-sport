@@ -1,6 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 00:30:18 02/12/2026
+## Cập nhật lúc: 01:00:07 02/12/2026
+
+#EXTINF:-1 tvg-id="cctv_1640305_chuoitay" tvg-name="Pyramids FC vs Future FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130130_0a3cecdf.png" group-title="Chuối TV" start-time="1796148000",Pyramids FC vs Future FC - Chuối Tây [HD1] — Cúp Ai Cập
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1653254_chuoinho" tvg-name="Egypt U17 vs Colombia U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145015_7edad13f.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_145015_7edad13f.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_145008_7f305cf9.png" group-title="Chuối TV" start-time="1796137200",Egypt U17 vs Colombia U17 - Chuối Nhỏ [FHD] — World Cup - U17
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -25,12 +31,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://liv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1640305_chuoitay" tvg-name="Pyramids FC vs Future FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130130_0a3cecdf.png" group-title="Chuối TV" start-time="1796148000",Pyramids FC vs Future FC - Chuối Tây [FHD] — Cúp Ai Cập
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1648352_chuoinho" tvg-name="Bayern München vs Hertha BSC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130259_7b7cc6ff.png" group-title="Chuối TV" start-time="1796154300",Bayern München vs Hertha BSC - Chuối Nhỏ [FHD] — Cúp Đức
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -128,3 +128,13 @@ https://live05.wecile.app/live/02456966.m3u8|Referer=https://colatvttbdh.tv/&Ori
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/33982309.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_ezk96ijnp90u1kn" tvg-name="Waalwijk vs Cambuur" tvg-logo="https://img.cltvap.cc/football/team/66fea185f2f39d205f96b5d1a41ae9f4.png!w80" home-logo="https://img.cltvap.cc/football/team/66fea185f2f39d205f96b5d1a41ae9f4.png!w80" away-logo="https://img.cltvap.cc/football/team/d5cd028beef8bae114183a2635742176.png!w80" group-title="Cola TV" start-time="1796147100",Waalwijk vs Cambuur - BLV MOUNTAIN DEW — Cúp bóng đá Hà Lan
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/87547578.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_ndkz6i28zjvixq3" tvg-name="Antequera CF vs CLB Levante" tvg-logo="https://img.cltvap.cc/football/team/6b4e377974d6bd4cfa5486987a614a66.png!w80" home-logo="https://img.cltvap.cc/football/team/6b4e377974d6bd4cfa5486987a614a66.png!w80" away-logo="https://img.cltvap.cc/football/team/13e2038bd23a38ce32a3eb259c8bf7d8.png!w80" group-title="Cola TV" start-time="1796148000",Antequera CF vs CLB Levante - BLV RỒNG ĐỎ — Cúp Nhà vua Tây Ban Nha
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/88508431.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
