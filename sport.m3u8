@@ -1,18 +1,6 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 20:30:08 01/12/2026
-
-#EXTINF:-1 tvg-id="cctv_998866_chuoisay" tvg-name="Công An Nhân Dân vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20261128_111723_dae39713.jpg" home-logo="https://media.chuoichientv.net/media/20261128_111723_dae39713.jpg" away-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Chuối TV" start-time="1796126400",Công An Nhân Dân vs Quân Đội - Chuối Sấy [HD1] — Bóng Chuyền Đại Hội
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1653252_chuoilua" tvg-name="Serbia U17 vs China PR U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_144548_e0a7ed3f.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_144548_e0a7ed3f.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_145024_d31bb816.png" group-title="Chuối TV" start-time="1796131800",Serbia U17 vs China PR U17 - Chuối Lửa [FHD] — World Cup - U17
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+## Cập nhật lúc: 21:00:26 01/12/2026
 
 #EXTINF:-1 tvg-id="cctv_1629994_chuoitay" tvg-name="Beijing Guoan vs Ratchaburi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133504_eae218ac.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133504_eae218ac.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_131732_9a3f3007.png" group-title="Chuối TV" start-time="1796127300",Beijing Guoan vs Ratchaburi - Chuối Tây [FHD] — AFC Champions League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -37,6 +25,12 @@ https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1653252_chuoilua" tvg-name="Serbia U17 vs China PR U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_144548_e0a7ed3f.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_144548_e0a7ed3f.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_145024_d31bb816.png" group-title="Chuối TV" start-time="1796131800",Serbia U17 vs China PR U17 - Chuối Lửa [FHD] — World Cup - U17
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1653254_chuoinho" tvg-name="Egypt U17 vs Colombia U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145015_7edad13f.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_145015_7edad13f.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_145008_7f305cf9.png" group-title="Chuối TV" start-time="1796137200",Egypt U17 vs Colombia U17 - Chuối Nhỏ [FHD] — World Cup - U17
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -189,6 +183,11 @@ https://live05.wecile.app/live/14830711.m3u8|Referer=https://colatvttbdh.tv/&Ori
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/88508431.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_jek33i84zr9t9ko" tvg-name="Al Taee vs Al Jabalain" tvg-logo="https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80" home-logo="https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80" away-logo="https://img.cltvap.cc/football/team/ff21a5b966039a14fa4cd721d29b40ee.png!w80" group-title="Cola TV" start-time="1796127600",Al Taee vs Al Jabalain - BLV SPRITE — Giải bóng đá Hạng nhất Ả Rập Xê Út
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/75748097.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cola_34kgmiolj59feko" tvg-name="Al Jndal vs CLB AL Rabeea Jeddah" tvg-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png!w80" home-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png!w80" away-logo="https://img.cltvap.cc/football/team/ad6d65af610226d028067171bfb6839d.png!w80" group-title="Cola TV" start-time="1796127900",Al Jndal vs CLB AL Rabeea Jeddah - BLV AQUA — Giải bóng đá Hạng nhất Ả Rập Xê Út
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
