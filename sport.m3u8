@@ -1,12 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 15:30:05 02/12/2026
+## Cập nhật lúc: 16:00:06 02/12/2026
 
-#EXTINF:-1 tvg-id="cctv_1648394_chuoichao" tvg-name="Pesik Kuningan vs Persikad Depok FC" tvg-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" home-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" away-logo="https://media.api-sports.io/football/teams/26646.png" group-title="Chuối TV" start-time="1796200200",Pesik Kuningan vs Persikad Depok FC - Chuối Chao [HD1] — League Cup Indonesia
+#EXTINF:-1 tvg-id="cctv_1648394_chuoichao" tvg-name="Pesik Kuningan vs Persikad Depok FC" tvg-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" home-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" away-logo="https://media.api-sports.io/football/teams/26646.png" group-title="Chuối TV" start-time="1796200200",Pesik Kuningan vs Persikad Depok FC - Chuối Chao [FHD] — League Cup Indonesia
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_996549_chuoitay" tvg-name="Ninh Binh vs Vĩnh Long" tvg-logo="https://media.chuoichientv.net/media/20261031_095825_9853fdd5.png" home-logo="https://media.chuoichientv.net/media/20261031_095825_9853fdd5.png" away-logo="https://media.chuoichientv.net/media/20261128_125331_dae39713.jpg" group-title="Chuối TV" start-time="1796203800",Ninh Binh vs Vĩnh Long - Chuối Tây [FHD] — Bóng Chuyền Đại Hội
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -226,3 +226,8 @@ https://cdnhls.xbdbotv.live/live/MTk3MzI1MTY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmF
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/87379114.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_34kgmigy2wlueko" tvg-name="Úc Nữ vs Colombia Nữ" tvg-logo="https://img.cltvap.cc/football/team/1321008697de305bc0135838af8d2670.png!w80" home-logo="https://img.cltvap.cc/football/team/1321008697de305bc0135838af8d2670.png!w80" away-logo="https://img.cltvap.cc/football/team/4ad382fa7f5521e7c7ce22d8eb3f2d5b.png!w80" group-title="Cola TV" start-time="1796201100",Úc Nữ vs Colombia Nữ - BLV MOUNTAIN DEW — Giao hữu Quốc tế
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/87547578.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
