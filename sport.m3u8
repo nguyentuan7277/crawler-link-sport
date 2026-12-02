@@ -1,18 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 18:00:11 02/12/2026
+## Cập nhật lúc: 18:30:10 02/12/2026
 
 #EXTINF:-1 tvg-id="cctv_996549_chuoitay" tvg-name="Ninh Binh vs Vĩnh Long" tvg-logo="https://media.chuoichientv.net/media/20261031_095825_9853fdd5.png" home-logo="https://media.chuoichientv.net/media/20261031_095825_9853fdd5.png" away-logo="https://media.chuoichientv.net/media/20261128_125331_dae39713.jpg" group-title="Chuối TV" start-time="1796203800",Ninh Binh vs Vĩnh Long - Chuối Tây [HD1] — Bóng Chuyền Đại Hội
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1635031_chuoinho" tvg-name="Quy Nhơn FC vs Becamex Hồ Chí Minh" tvg-logo="https://media.chuoichientv.net/media/20250912_195544_125d9f93.jpeg" home-logo="https://media.chuoichientv.net/media/20250912_195544_125d9f93.jpeg" away-logo="https://media.chuoichientv.net/media/20250817_040322_4c7dd564.png" group-title="Chuối TV" start-time="1796209200",Quy Nhơn FC vs Becamex Hồ Chí Minh - Chuối Nhỏ [HD1] — V.League 2
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1629997_chuoila" tvg-name="Jeonbuk Motors vs Gamba Osaka" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133955_c8eda616.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133955_c8eda616.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_132412_e5fc55e1.png" group-title="Chuối TV" start-time="1796205600",Jeonbuk Motors vs Gamba Osaka - Chuối Lá [FHD] — AFC Champions League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -31,6 +25,12 @@ https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1635031_chuoinho" tvg-name="Quy Nhơn FC vs Becamex Hồ Chí Minh" tvg-logo="https://media.chuoichientv.net/media/20250912_195544_125d9f93.jpeg" home-logo="https://media.chuoichientv.net/media/20250912_195544_125d9f93.jpeg" away-logo="https://media.chuoichientv.net/media/20250817_040322_4c7dd564.png" group-title="Chuối TV" start-time="1796209200",Quy Nhơn FC vs Becamex Hồ Chí Minh - Chuối Nhỏ [FHD] — V.League 2
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_999763_chuoikem" tvg-name="Geleximco Hưng Yên vs Ninh Binh" tvg-logo="https://media.chuoichientv.net/media/20251008_222103_1442d439.png" home-logo="https://media.chuoichientv.net/media/20251008_222103_1442d439.png" away-logo="https://media.chuoichientv.net/media/20261031_095825_9853fdd5.png" group-title="Chuối TV" start-time="1796212800",Geleximco Hưng Yên vs Ninh Binh - Chuối Kem [FHD] — Bóng Chuyền Đại Hội
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -222,11 +222,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MzI1MTY6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmJ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk3MzI1MTY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmFudmV3NHgya3k5ZXFwcjMzY2poOXlpNQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cola_l6kegirz3geav75" tvg-name="PSGC Ciamis vs Garudayaksa FC" tvg-logo="https://img.cltvap.cc/football/team/1892b024c9cc4a81f33795acdacab211.png!w80" home-logo="https://img.cltvap.cc/football/team/1892b024c9cc4a81f33795acdacab211.png!w80" away-logo="https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png!w80" group-title="Cola TV" start-time="1796202000",PSGC Ciamis vs Garudayaksa FC - BLV POCARI — IDN LC
-#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://live05.wecile.app/live/19919577.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-id="cola_o17pjio2398uy7j" tvg-name="CLB Jeonbuk Hyundai Motors vs Gamba Osaka" tvg-logo="https://img.cltvap.cc/football/team/ee2117f952745163fecfa4b74a6a2bea.png!w80" home-logo="https://img.cltvap.cc/football/team/ee2117f952745163fecfa4b74a6a2bea.png!w80" away-logo="https://img.cltvap.cc/football/team/91008a96b5de8c75376d17057f89890e.png!w80" group-title="Cola TV" start-time="1796205600",CLB Jeonbuk Hyundai Motors vs Gamba Osaka - BLV REVIVE — AFC Giải vô địch Champions Elite
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -256,3 +251,8 @@ https://live05.wecile.app/live/78905744.m3u8|Referer=https://colatvttbdh.tv/&Ori
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/88508431.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_ndkzysne698bx73" tvg-name="Dalian Women vs SiChuan JinQiang Women" tvg-logo="https://img.cltvap.cc/basketball/team/nfc76640e91459ce3f67f87a8f8dbf622.png!w80" home-logo="https://img.cltvap.cc/basketball/team/nfc76640e91459ce3f67f87a8f8dbf622.png!w80" away-logo="https://img.cltvap.cc/basketball/team/762193981179bd9e412c2f38d2846449.png!w80" group-title="Cola TV" start-time="1796211000",Dalian Women vs SiChuan JinQiang Women - BLV ROCKSTAR — Giải bóng rổ nữ Trung Quốc
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/82054853.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
