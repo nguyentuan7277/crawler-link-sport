@@ -1,18 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 07:30:06 04/12/2026
+## Cập nhật lúc: 08:00:05 04/12/2026
 
-#EXTINF:-1 tvg-id="cctv_1653400_troctru" tvg-name="Liverpool Montevideo vs CA Penarol" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131720_d21c9105.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_131720_d21c9105.png" away-logo="https://media.chuoichientv.net/media/20260417_002039_130c7417.png" group-title="Chuối TV" start-time="1796338800",Liverpool Montevideo vs CA Penarol - Trốc Tru [FHD] — Primera División - Apertura
+#EXTINF:-1 tvg-id="cctv_1653478_chuoisay" tvg-name="Estrella Roja vs Real Espana" tvg-logo="https://media.api-sports.io/football/teams/28541.png" home-logo="https://media.api-sports.io/football/teams/28541.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130636_8fa407c2.png" group-title="Chuối TV" start-time="1796346000",Estrella Roja vs Real Espana - Chuối Sấy [HD2] — Liga Nacional
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1653478_chuoisay" tvg-name="Estrella Roja vs Real Espana" tvg-logo="https://media.api-sports.io/football/teams/28541.png" home-logo="https://media.api-sports.io/football/teams/28541.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130636_8fa407c2.png" group-title="Chuối TV" start-time="1796346000",Estrella Roja vs Real Espana - Chuối Sấy [FHD] — Liga Nacional
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_993117_chuoitay" tvg-name="Monterrey vs Guadalajara Chivas" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131433_e85dcdc4.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_131433_e85dcdc4.png" away-logo="https://media.chuoichientv.net/media/20260724_223350_d469c078.png" group-title="Chuối TV" start-time="1796353200",Monterrey vs Guadalajara Chivas - Chuối Tây [FHD] — VĐQG Mexico
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -109,3 +103,8 @@ https://cdnhls.xbdbotv.live/live/MTk3MzI2MDI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnR
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/56998120.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_edq0esdrox0aekx" tvg-name="Chicago Bulls vs Cleveland Cavaliers" tvg-logo="https://img.cltvap.cc/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png!w80" home-logo="https://img.cltvap.cc/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png!w80" away-logo="https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80" group-title="Cola TV" start-time="1796346000",Chicago Bulls vs Cleveland Cavaliers - BLV 247 — Hiệp hội Bóng rổ Quốc gia
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/90865415.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
