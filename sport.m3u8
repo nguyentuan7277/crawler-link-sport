@@ -1,18 +1,6 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 21:00:27 04/12/2026
-
-#EXTINF:-1 tvg-id="cctv_1577615_chuoila" tvg-name="Spartak Kostroma vs Ska-khabarovsk" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_141126_78e6132b.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_141126_78e6132b.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133808_05f58d3d.png" group-title="Chuối TV" start-time="1796392800",Spartak Kostroma vs Ska-khabarovsk - Chuối Lá [HD1] — FNL Nga
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1622855_chuoinho" tvg-name="Dewa United vs Persepam Madura Utd" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134622_a3813d5b.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134622_a3813d5b.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134616_ea998238.png" group-title="Chuối TV" start-time="1796385600",Dewa United vs Persepam Madura Utd - Chuối Nhỏ [FHD] — VĐQG Indonesia
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+## Cập nhật lúc: 21:30:30 04/12/2026
 
 #EXTINF:-1 tvg-id="cctv_1603092_chuoichao" tvg-name="Al Khaleej Saihat vs Al-Ittihad FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134001_23e85ea3.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134001_23e85ea3.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" group-title="Chuối TV" start-time="1796388900",Al Khaleej Saihat vs Al-Ittihad FC - Chuối Chao [FHD] — Saudi Pro League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -25,6 +13,12 @@ https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://l
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1577615_chuoila" tvg-name="Spartak Kostroma vs Ska-khabarovsk" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_141126_78e6132b.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_141126_78e6132b.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133808_05f58d3d.png" group-title="Chuối TV" start-time="1796392800",Spartak Kostroma vs Ska-khabarovsk - Chuối Lá [FHD] — FNL Nga
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1603089_troctru" tvg-name="Al-Ahli Jeddah vs Al-Faisaly FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_e6842fb5.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_e6842fb5.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134008_ab62e860.png" group-title="Chuối TV" start-time="1796397300",Al-Ahli Jeddah vs Al-Faisaly FC - Trốc Tru [FHD] — Saudi Pro League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -100,11 +94,6 @@ https://cdnhls.xbdbotv.live/live/MTk3Nzg3ODM6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2Om4
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk3Nzg3OTI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmY1am9sODlqaTJ4Z2VjbXRiaDBqaDQ2eA/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="biaom_19872958" tvg-name="Công an TP.Hồ Chí Minh vs Thép Xanh Nam Định" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-tpho-chi-minh-13369" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-tpho-chi-minh-13369" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/thep-xanh-nam-inh-18518" group-title="BiaomTV" start-time="1796382000",Công an TP.Hồ Chí Minh vs Thép Xanh Nam Định - Lẩu Ếch — VĐQG Việt Nam
-#EXTVLCOPT:http-referrer=https://biaomtv18.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk4NzI5NTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhmcmcwenQ5NHE3MWFoYmdxaW1oMGczbQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="biaom_19778799" tvg-name="Al Ahli vs Al Faisaly" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-faisaly-6883" group-title="BiaomTV" start-time="1796397300",Al Ahli vs Al Faisaly - Vịt Nướng — VĐQG Ả Rập Saudi
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
