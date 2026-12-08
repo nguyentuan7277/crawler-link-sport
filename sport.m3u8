@@ -1,12 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 17:00:09 08/12/2026
+## Cập nhật lúc: 17:30:17 08/12/2026
 
-#EXTINF:-1 tvg-id="cctv_998816_chuoitay" tvg-name="Quân Đội vs Hà Nội" tvg-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" home-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" away-logo="https://media.chuoichientv.net/media/20250913_223056_ad69588a.png" group-title="Chuối TV" start-time="1796722200",Quân Đội vs Hà Nội - Chuối Tây [HD1] — Bóng Chuyền Đại Hội
+#EXTINF:-1 tvg-id="cctv_998816_chuoitay" tvg-name="Quân Đội vs Hà Nội" tvg-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" home-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" away-logo="https://media.chuoichientv.net/media/20250913_223056_ad69588a.png" group-title="Chuối TV" start-time="1796722200",Quân Đội vs Hà Nội - Chuối Tây [FHD] — Bóng Chuyền Đại Hội
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1649450_chuoikem" tvg-name="Burapha United vs Rasi Salai United" tvg-logo="https://media.api-sports.io/football/teams/26998.png" home-logo="https://media.api-sports.io/football/teams/26998.png" away-logo="https://media.api-sports.io/football/teams/15282.png" group-title="Chuối TV" start-time="1796724000",Burapha United vs Rasi Salai United - Chuối Kem [FHD] — League Cup
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -14,29 +14,11 @@ https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cctv_1622862_chuoichao" tvg-name="PSM Makassar vs Persik Kediri" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134616_ffeccce1.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134616_ffeccce1.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png" group-title="Chuối TV" start-time="1796718600",PSM Makassar vs Persik Kediri - Chuối Chao [FHD] — VĐQG Indonesia
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1637397_chuoila" tvg-name="AEK Athens U19 vs Galatasaray U19" tvg-logo="https://media.api-sports.io/football/teams/7944.png" home-logo="https://media.api-sports.io/football/teams/7944.png" away-logo="https://media.api-sports.io/football/teams/7900.png" group-title="Chuối TV" start-time="1796727600",AEK Athens U19 vs Galatasaray U19 - Chuối Lá [FHD] — UEFA Youth League
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-id="cctv_1637400_chuoinho" tvg-name="Barcelona U19 vs Manchester City U19" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134407_0863f8f9.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134407_0863f8f9.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134414_459543d1.png" group-title="Chuối TV" start-time="1796727600",Barcelona U19 vs Manchester City U19 - Chuối Nhỏ [FHD] — UEFA Youth League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1637403_angao" tvg-name="Napoli U19 vs Club Brugge U19" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png" group-title="Chuối TV" start-time="1796734800",Napoli U19 vs Club Brugge U19 - Chuối Già [FHD] — UEFA Youth League
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1637398_chuoisay" tvg-name="Roma U19 vs Sporting CP U19" tvg-logo="https://media.api-sports.io/football/teams/7966.png" home-logo="https://media.api-sports.io/football/teams/7966.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134424_7eae2211.png" group-title="Chuối TV" start-time="1796734800",Roma U19 vs Sporting CP U19 - Chuối Sấy [FHD] — UEFA Youth League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -44,11 +26,11 @@ https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://li
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cctv_1637402_troctru" tvg-name="Manchester United U19 vs RB Leipzig U19" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134419_6dff7e1a.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134419_6dff7e1a.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134128_8f874a39.png" group-title="Chuối TV" start-time="1796738400",Manchester United U19 vs RB Leipzig U19 - Trốc Tru [FHD] — UEFA Youth League
+#EXTINF:-1 tvg-id="cctv_1637402_angao" tvg-name="Manchester United U19 vs RB Leipzig U19" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134419_6dff7e1a.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134419_6dff7e1a.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134128_8f874a39.png" group-title="Chuối TV" start-time="1796738400",Manchester United U19 vs RB Leipzig U19 - Chuối Già [FHD] — UEFA Youth League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1637401_chuoilua" tvg-name="Bayern München U19 vs Slavia Praha U19" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png" away-logo="https://media.api-sports.io/football/teams/7933.png" group-title="Chuối TV" start-time="1796742000",Bayern München U19 vs Slavia Praha U19 - Chuối Lửa [FHD] — UEFA Youth League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -62,11 +44,11 @@ https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://li
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cctv_1630005_chuoila" tvg-name="Al-Gharafa vs Al-Nassr" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130845_c31bfe11.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130845_c31bfe11.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png" group-title="Chuối TV" start-time="1796745600",Al-Gharafa vs Al-Nassr - Chuối Lá [FHD] — AFC Champions League
+#EXTINF:-1 tvg-id="cctv_1630005_troctru" tvg-name="Al-Gharafa vs Al-Nassr" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130845_c31bfe11.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130845_c31bfe11.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png" group-title="Chuối TV" start-time="1796745600",Al-Gharafa vs Al-Nassr - Trốc Tru [FHD] — AFC Champions League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1635744_chuoinho" tvg-name="Viking vs Feyenoord" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133438_3983bb8a.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133438_3983bb8a.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125612_6bb530d8.png" group-title="Chuối TV" start-time="1796751900",Viking vs Feyenoord - Chuối Nhỏ [FHD] — UEFA Champions League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -121,6 +103,18 @@ https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1653978_chuoikem" tvg-name="Millonarios vs Deportivo Cali" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133531_9d48bb0f.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133531_9d48bb0f.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133532_3aea03a4.png" group-title="Chuối TV" start-time="1796768100",Millonarios vs Deportivo Cali - Chuối Kem [FHD] — VĐQG Colombia
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1654321_troctru" tvg-name="Universitario vs Alianza Lima" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133858_b768c483.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133858_b768c483.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133900_5ae380d7.png" group-title="Chuối TV" start-time="1796770800",Universitario vs Alianza Lima - Trốc Tru [FHD] — VĐQG Peru
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="biaom_19813592" tvg-name="Adhyaksa vs Persija" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adhyaksa-274562" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adhyaksa-274562" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persija-6733" group-title="BiaomTV" start-time="1796731200",Adhyaksa vs Persija - TIGER — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
@@ -212,7 +206,12 @@ https://cdnhls.xbdbotv.live/live/MTk4NzI2MzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/99121525.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cola_63kv9igyn9xhx7e" tvg-name="PSM Makassar vs CLB Persik Kediri" tvg-logo="https://img.cltvap.cc/football/team/0d74d0d263697b29a9ad3bfc78a6cc46.png!w80" home-logo="https://img.cltvap.cc/football/team/0d74d0d263697b29a9ad3bfc78a6cc46.png!w80" away-logo="https://img.cltvap.cc/football/team/c80d70c62b8f67dd121a1be0d574bfd5.png!w80" group-title="Cola TV" start-time="1796718600",PSM Makassar vs CLB Persik Kediri - BLV GIÀ LÀNG — Giải bóng đá Liga 1 Indonesia
+#EXTINF:-1 tvg-id="cola_ezk90sp2x14a1kn" tvg-name="Anyang KGC vs Mobis Phoebus" tvg-logo="https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80" home-logo="https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80" away-logo="https://img.cltvap.cc/basketball/team/8e93da8386dc5b378446762993400ca7.png!w80" group-title="Cola TV" start-time="1796724000",Anyang KGC vs Mobis Phoebus - BLV 247 — Giải bóng rổ nam Hàn Quốc
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://live05.wecile.app/live/14830711.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/90865415.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_oj7x9ixo53dt47g" tvg-name="Baku Sporting vs CLB Zaqatala" tvg-logo="https://img.cltvap.cc/football/team/afd11580da1ff691b68dcb564d9d10e5.png!w80" home-logo="https://img.cltvap.cc/football/team/afd11580da1ff691b68dcb564d9d10e5.png!w80" away-logo="https://img.cltvap.cc/football/team/62df271d4693324655e258e10b20b913.png!w80" group-title="Cola TV" start-time="1796724000",Baku Sporting vs CLB Zaqatala - BLV TEPPY — Hạng nhất Azerbaijan
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/33860426.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
