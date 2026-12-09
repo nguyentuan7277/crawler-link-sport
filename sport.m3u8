@@ -1,12 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 19:00:12 09/12/2026
+## Cập nhật lúc: 19:30:13 09/12/2026
 
-#EXTINF:-1 tvg-id="cctv_1639360_chuoinho" tvg-name="Ratchaburi vs Manila Digger" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131732_9a3f3007.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_131732_9a3f3007.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_142522_ade6ad2d.png" group-title="Chuối TV" start-time="1796817600",Ratchaburi vs Manila Digger - Chuối Nhỏ [FHD] — ASEAN Club Championship
+#EXTINF:-1 tvg-id="cctv_999847_chuoikem" tvg-name="TP. Hồ Chí Minh vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20260417_091125_e069e829.png" home-logo="https://media.chuoichientv.net/media/20260417_091125_e069e829.png" away-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Chuối TV" start-time="1796808600",TP. Hồ Chí Minh vs Quân Đội - Chuối Kem [FHD] — Bóng Chuyền Đại Hội
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1551237_chuoitay" tvg-name="Kuching FA vs Pusamania Borneo" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133857_ce6dbf10.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133857_ce6dbf10.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134616_2456a9ca.png" group-title="Chuối TV" start-time="1796815800",Kuching FA vs Pusamania Borneo - Chuối Tây [FHD] — ASEAN Club Championship
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -19,6 +19,12 @@ https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1639360_chuoinho" tvg-name="Ratchaburi vs Manila Digger" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131732_9a3f3007.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_131732_9a3f3007.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_142522_ade6ad2d.png" group-title="Chuối TV" start-time="1796817600",Ratchaburi vs Manila Digger - Chuối Nhỏ [FHD] — ASEAN Club Championship
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1637406_troctru" tvg-name="Arsenal U19 vs Real Madrid U19" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134431_10ca77e6.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134431_10ca77e6.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134416_29837a89.png" group-title="Chuối TV" start-time="1796821200",Arsenal U19 vs Real Madrid U19 - Trốc Tru [FHD] — UEFA Youth League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -168,11 +174,6 @@ https://cdnhls.xbdbotv.live/live/MTk4NzI2MjE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk4NzM3NDM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnczNm00dGxhNmwwdnNvaTYxd2lteGdkbA/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cola_ndkzysnplw2hx73" tvg-name="Seoul Samsung Thunders vs KCC Egis" tvg-logo="https://img.cltvap.cc/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png!w80" home-logo="https://img.cltvap.cc/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png!w80" away-logo="https://img.cltvap.cc/basketball/team/0add24fc964de3ea25e83417aa301f81.png!w80" group-title="Cola TV" start-time="1796810400",Seoul Samsung Thunders vs KCC Egis - BLV TARZAAN — Giải bóng rổ nam Hàn Quốc
-#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://live05.wecile.app/live/56998120.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-id="cola_zrkn6i1mr4yswql" tvg-name="Vissel Kobe vs Shimizu S-Pulse" tvg-logo="https://img.cltvap.cc/football/team/d85cce27ab583e5b3cead155f02b098a.png!w80" home-logo="https://img.cltvap.cc/football/team/d85cce27ab583e5b3cead155f02b098a.png!w80" away-logo="https://img.cltvap.cc/football/team/fa4105f0408ef893d941e70ae003ab4c.png!w80" group-title="Cola TV" start-time="1796810400",Vissel Kobe vs Shimizu S-Pulse - BLV  KHÔNG ĐỘ — Emperors Cup
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -187,6 +188,11 @@ https://live05.wecile.app/live/75748097.m3u8|Referer=https://colatvttbdh.tv/&Ori
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/16226575.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_ndkz6i288zltxq3" tvg-name="Songkhla FC vs Pattani" tvg-logo="https://img.cltvap.cc/football/team/e468328a4c4e6599b345baba80b8c6d6.png!w80" home-logo="https://img.cltvap.cc/football/team/e468328a4c4e6599b345baba80b8c6d6.png!w80" away-logo="https://img.cltvap.cc/football/team/4fe4cf906ee7b1399a1b0468432c74cd.png!w80" group-title="Cola TV" start-time="1796814000",Songkhla FC vs Pattani - BLV WARRIOR — Cúp Liên đoàn Thái Lan
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/97885009.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cola_zrkn6i4j483awql" tvg-name="CLB Tampines vs Thành phố Hồ Chí Minh" tvg-logo="https://img.cltvap.cc/football/team/23dc72567ad2999491dfe56b50f7df62.png!w80" home-logo="https://img.cltvap.cc/football/team/23dc72567ad2999491dfe56b50f7df62.png!w80" away-logo="https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png!w80" group-title="Cola TV" start-time="1796815800",CLB Tampines vs Thành phố Hồ Chí Minh - BLV REVIVE — Asean Club Championship Shopee Cup
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
@@ -222,3 +228,13 @@ https://live05.wecile.app/live/82054853.m3u8|Referer=https://colatvttbdh.tv/&Ori
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/87379114.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_69759iryy3ecgk2" tvg-name="Muang Thong Utd vs Chiến binh Lamphun" tvg-logo="https://img.cltvap.cc/football/team/3304b66faaa7843336b931db14e7fbc7.png!w80" home-logo="https://img.cltvap.cc/football/team/3304b66faaa7843336b931db14e7fbc7.png!w80" away-logo="https://img.cltvap.cc/football/team/4ae0f663455112a2fdc1594e3810aff2.png!w80" group-title="Cola TV" start-time="1796817600",Muang Thong Utd vs Chiến binh Lamphun - BLV RỒNG ĐỎ — Cúp Liên đoàn Thái Lan
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/88508431.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_527r3i30enda47e" tvg-name="Ratchaburi vs Manila Digger FC" tvg-logo="https://img.cltvap.cc/football/team/ca2b8d70931647840c78209be51763a3.png!w80" home-logo="https://img.cltvap.cc/football/team/ca2b8d70931647840c78209be51763a3.png!w80" away-logo="https://img.cltvap.cc/football/team/9d79080ca3ed7143abccd7eda30cf692.png!w80" group-title="Cola TV" start-time="1796817600",Ratchaburi vs Manila Digger FC - BLV C2 — Asean Club Championship Shopee Cup
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/08552895.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
