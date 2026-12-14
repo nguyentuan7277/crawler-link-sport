@@ -1,12 +1,6 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 06:30:08 14/12/2026
-
-#EXTINF:-1 tvg-id="cctv_1655703_angao" tvg-name="Santa Fe vs Bucaramanga" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133536_ca511a27.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133536_ca511a27.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="Chuối TV" start-time="1797204600",Santa Fe vs Bucaramanga - Chuối Già [FHD] — VĐQG Colombia
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+## Cập nhật lúc: 07:00:06 14/12/2026
 
 #EXTINF:-1 tvg-id="cctv_1654322_troctru" tvg-name="Alianza Lima vs Universitario" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133900_5ae380d7.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133900_5ae380d7.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133858_b768c483.png" group-title="Chuối TV" start-time="1797199200",Alianza Lima vs Universitario - Trốc Tru [FHD] — VĐQG Peru
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -14,43 +8,94 @@ https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://li
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="cctv_1655703_angao" tvg-name="Santa Fe vs Bucaramanga" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133536_ca511a27.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133536_ca511a27.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="Chuối TV" start-time="1797204600",Santa Fe vs Bucaramanga - Chuối Già [FHD] — VĐQG Colombia
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="cctv_1654581_chuoisay" tvg-name="Guadalajara Chivas vs Cruz Azul" tvg-logo="https://media.chuoichientv.net/media/20260724_223350_d469c078.png" home-logo="https://media.chuoichientv.net/media/20260724_223350_d469c078.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" group-title="Chuối TV" start-time="1797214020",Guadalajara Chivas vs Cruz Azul - Chuối Sấy [FHD] — VĐQG Mexico
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="biaom_19735082" tvg-name="Werder Bremen vs Bayer Leverkusen" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/werder-bremen-82" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/werder-bremen-82" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bayer-04-leverkusen-3321" group-title="BiaomTV" start-time="1797186600",Werder Bremen vs Bayer Leverkusen - NEM NƯỚNG  — VĐQG Đức
+#EXTINF:-1 tvg-id="biaom_19813606" tvg-name="PSIM Yogyakarta vs Arema" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/psim-yogyakarta-27652" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/psim-yogyakarta-27652" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="BiaomTV" start-time="1797237000",PSIM Yogyakarta vs Arema - SAPPHIRE — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MzUwODI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Onh3OW1leHJnbTFkaGh4cmJpb2g3OHg2aA/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MDY6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmw3dm45Y2JmdnB6YXFpdXpxOGxkMjZqcw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="biaom_19722060" tvg-name="Crystal Palace vs Manchester United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="BiaomTV" start-time="1797188400",Crystal Palace vs Manchester United - Vịt Nướng — Ngoại Hạng Anh
+#EXTINF:-1 tvg-id="biaom_19813605" tvg-name="Persita vs Bhayangkara" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persita-18216" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persita-18216" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bhayangkara-5631" group-title="BiaomTV" start-time="1797237000",Persita vs Bhayangkara - TIGER — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNjA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm56NGZwb3NpYWQwcmoyZXhsZHRtOWQ1dg/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MDU6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmFxb2RwamJzNjVndjhxZDJiMXZvOGx1ZQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="biaom_19722060" tvg-name="Crystal Palace vs Manchester United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="BiaomTV" start-time="1797188400",Crystal Palace vs Manchester United - SAPPHIRE — Ngoại Hạng Anh
+#EXTINF:-1 tvg-id="biaom_19813607" tvg-name="Persib vs PSS Sleman" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/pss-sleman-27674" group-title="BiaomTV" start-time="1797249600",Persib vs PSS Sleman - ASAHI — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNjA6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmx2dTk5aDU4b2t6bnRydGRkNHdpY3E4aw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MDc6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om9jNHMxYmNxaGdsejczbmR1dHdkangwdQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="biaom_19713470" tvg-name="Napoli vs Milan" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/napoli-597" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/napoli-597" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/milan-113" group-title="BiaomTV" start-time="1797191100",Napoli vs Milan - Lẩu Ếch — VĐQG Ý
+#EXTINF:-1 tvg-id="biaom_19813608" tvg-name="Persik Kediri vs Persijap" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persik-kediri-7162" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persik-kediri-7162" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persijap-15028" group-title="BiaomTV" start-time="1797249600",Persik Kediri vs Persijap - SAPPORO — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NzA6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmFqdXB6cThmMDM4eTUyd3g3YzhtbGNlYQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MDg6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnJ1ZmttMDE5amdlN2d4cmdjdWhneXJkNA/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="biaom_19715512" tvg-name="Olympique Lyon vs Olympique Marseille" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/olympique-lyonnais-79" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/olympique-lyonnais-79" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/olympique-marseille-44" group-title="BiaomTV" start-time="1797191100",Olympique Lyon vs Olympique Marseille - HÀU NƯỚNG — VĐQG Pháp
+#EXTINF:-1 tvg-id="biaom_19746528" tvg-name="Gaziantep F.K. vs Beşiktaş" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gaziantep-fk-4192" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gaziantep-fk-4192" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="BiaomTV" start-time="1797267600",Gaziantep F.K. vs Beşiktaş - Vịt Nướng — VĐQG Thổ Nhĩ Kỳ
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MTU1MTI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnQ4Y2p1emlxeXQzMTV2aHRjY2F1azg1Nw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3NDY1Mjg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnQ5ZWpid2psdGVjc3A4OWhzajUzYmc3MQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="biaom_19732585" tvg-name="Real Madrid vs Osasuna" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-madrid-3468" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-madrid-3468" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/osasuna-459" group-title="BiaomTV" start-time="1797192000",Real Madrid vs Osasuna - TÔM CHIÊN — VĐQG Tây Ban Nha
+#EXTINF:-1 tvg-id="biaom_19713477" tvg-name="Atalanta vs Genoa" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/genoa-102" group-title="BiaomTV" start-time="1797269400",Atalanta vs Genoa - Lẩu Ếch — VĐQG Ý
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MzI1ODU6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnNvNWQ2dTYyYjNpcXdpYzhlZzhkM2ZnZQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MTM0Nzc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJ6MDlodmk0MzFzNnV5ajNsOThsejRsNQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19713477" tvg-name="Atalanta vs Genoa" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/genoa-102" group-title="BiaomTV" start-time="1797269400",Atalanta vs Genoa - NEM NƯỚNG  — VĐQG Ý
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MTM0Nzc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Omo4bDBsMHAzOWJ1NDQ1dzJ5dHh3MHRheQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19713477" tvg-name="Atalanta vs Genoa" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/genoa-102" group-title="BiaomTV" start-time="1797269400",Atalanta vs Genoa - TÔM CHIÊN — VĐQG Ý
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MTM0Nzc6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnlldzUyOGFuaHlqdmltZHFrdnZscXFtYg/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19713473" tvg-name="Juventus vs Monza" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/juventus-625" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/juventus-625" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/monza-1628" group-title="BiaomTV" start-time="1797277500",Juventus vs Monza - Vịt Nướng — VĐQG Ý
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MTM0NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmtqdW53N2p1MTJxMHY4c2kzaDNwMW95OQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19732588" tvg-name="Espanyol vs Celta Vigo" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/espanyol-528" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/espanyol-528" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/celta-de-vigo-36" group-title="BiaomTV" start-time="1797278400",Espanyol vs Celta Vigo - SAPPHIRE — VĐQG Tây Ban Nha
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MzI1ODg6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnc0dGdyeGhoMmt2NHcwY3B2OWtqOGp5NA/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19722058" tvg-name="Hull City vs Tottenham Hotspur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6" group-title="BiaomTV" start-time="1797278400",Hull City vs Tottenham Hotspur - Lẩu Ếch — Ngoại Hạng Anh
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnYzbG1iNWwzcDRrZjF6YXRkajk5OGh5dw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19722058" tvg-name="Hull City vs Tottenham Hotspur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6" group-title="BiaomTV" start-time="1797278400",Hull City vs Tottenham Hotspur - NEM NƯỚNG  — Ngoại Hạng Anh
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnBsMHRkYWt0dDFqZzNhOWZzZHJuMm1jag/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19722058" tvg-name="Hull City vs Tottenham Hotspur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6" group-title="BiaomTV" start-time="1797278400",Hull City vs Tottenham Hotspur - TÔM CHIÊN — Ngoại Hạng Anh
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om04a2V3Y2psM21ram50N3B4NXFlNXduYw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19722058" tvg-name="Hull City vs Tottenham Hotspur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6" group-title="BiaomTV" start-time="1797278400",Hull City vs Tottenham Hotspur - ASAHI — Ngoại Hạng Anh
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnRvMGI5YjJyb2JyM3hmMmZuaTByN3U0aQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cola_527r3i39pj1u47e" tvg-name="Alianza Lima vs U. de Deportes" tvg-logo="https://img.cltvap.cc/football/team/8941e026a8debbd82633b019552e1515.png!w80" home-logo="https://img.cltvap.cc/football/team/8941e026a8debbd82633b019552e1515.png!w80" away-logo="https://img.cltvap.cc/football/team/415e4ed317b0b0a4aea7c8ddc5cdd658.png!w80" group-title="Cola TV" start-time="1797199200",Alianza Lima vs U. de Deportes - BLV PEPSI — Giải Vô Địch Quốc Gia Peru
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/59444581.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_o07dnin6vz6smkn" tvg-name="CLB Santa Fe vs Bucaramanga" tvg-logo="https://img.cltvap.cc/football/team/3e5d2a8571f005656c62c1b0bdbaae03.png!w80" home-logo="https://img.cltvap.cc/football/team/3e5d2a8571f005656c62c1b0bdbaae03.png!w80" away-logo="https://img.cltvap.cc/football/team/70c92764e181ce7abe6176c411a93fe3.png!w80" group-title="Cola TV" start-time="1797204600",CLB Santa Fe vs Bucaramanga - BLV TEPPY — Giải vô địch quốc gia Colombia
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/33860426.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
