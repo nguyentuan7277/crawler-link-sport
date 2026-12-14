@@ -1,6 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 20:30:10 14/12/2026
+## Cập nhật lúc: 21:00:18 14/12/2026
+
+#EXTINF:-1 tvg-id="cctv_1642219_chuoila" tvg-name="Kerala Blasters vs Minerva Punjab" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134732_a038a95b.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134732_a038a95b.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134730_1dfa7d00.png" group-title="Chuối TV" start-time="1797256800",Kerala Blasters vs Minerva Punjab - Chuối Lá [FHD] — Indian Super League
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1622878_chuoinho" tvg-name="Persib Bandung vs PSS Sleman" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134619_ae32ec34.png" group-title="Chuối TV" start-time="1797249600",Persib Bandung vs PSS Sleman - Chuối Nhỏ [FHD] — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -13,12 +19,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1642219_chuoila" tvg-name="Kerala Blasters vs Minerva Punjab" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134732_a038a95b.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134732_a038a95b.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134730_1dfa7d00.png" group-title="Chuối TV" start-time="1797256800",Kerala Blasters vs Minerva Punjab - Chuối Lá [FHD] — Indian Super League
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1612301_chuoichao" tvg-name="Masr vs Petrojet" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130128_a8132095.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130128_a8132095.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130126_76efc2e9.png" group-title="Chuối TV" start-time="1797260400",Masr vs Petrojet - Chuối Chao [FHD] — Ngoại Hạng Ai Cập 
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -85,11 +85,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk4MTM2MDc6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om9jNHMxYmNxaGdsejczbmR1dHdkangwdQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="biaom_19813608" tvg-name="Persik Kediri vs Persijap" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persik-kediri-7162" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persik-kediri-7162" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persijap-15028" group-title="BiaomTV" start-time="1797249600",Persik Kediri vs Persijap - SAPPORO — VĐQG Indonesia
-#EXTVLCOPT:http-referrer=https://biaomtv18.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MDg6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnJ1ZmttMDE5amdlN2d4cmdjdWhneXJkNA/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-id="biaom_19746528" tvg-name="Gaziantep F.K. vs Beşiktaş" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gaziantep-fk-4192" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gaziantep-fk-4192" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/besiktas-554" group-title="BiaomTV" start-time="1797267600",Gaziantep F.K. vs Beşiktaş - Vịt Nướng — VĐQG Thổ Nhĩ Kỳ
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -139,21 +134,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om0
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnRvMGI5YjJyb2JyM3hmMmZuaTByN3U0aQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cola_vmqy6sn40drtgk9" tvg-name="Liaoning Bengang vs Tianjin Pioneers" tvg-logo="https://img.cltvap.cc/basketball/team/03173dab50b9418d1a834a91104d90a4.png!w80" home-logo="https://img.cltvap.cc/basketball/team/03173dab50b9418d1a834a91104d90a4.png!w80" away-logo="https://img.cltvap.cc/basketball/team/ca7a0200923048ff354ddcce89b8f12b.png!w80" group-title="Cola TV" start-time="1797248100",Liaoning Bengang vs Tianjin Pioneers - BLV Cozy — Giải bóng rổ nam Trung Quốc
-#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://live05.wecile.app/live/87379114.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cola_9gklzi182noim7x" tvg-name="CLB Persib Bandung vs CLB PSS Sleman" tvg-logo="https://img.cltvap.cc/football/team/b2004093bf25a5a8d1768970d6e49d71.png!w80" home-logo="https://img.cltvap.cc/football/team/b2004093bf25a5a8d1768970d6e49d71.png!w80" away-logo="https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png!w80" group-title="Cola TV" start-time="1797249600",CLB Persib Bandung vs CLB PSS Sleman - BLV MOUNTAIN DEW — Giải bóng đá Liga 1 Indonesia
-#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://live05.wecile.app/live/87547578.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cola_ndkz6i3w4xxcxq3" tvg-name="CLB Persik Kediri vs Persijap Jepara" tvg-logo="https://img.cltvap.cc/football/team/c80d70c62b8f67dd121a1be0d574bfd5.png!w80" home-logo="https://img.cltvap.cc/football/team/c80d70c62b8f67dd121a1be0d574bfd5.png!w80" away-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png!w80" group-title="Cola TV" start-time="1797249600",CLB Persik Kediri vs Persijap Jepara - BLV MONSTER — Giải bóng đá Liga 1 Indonesia
-#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://live05.wecile.app/live/75915087.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cola_ndkz6i3pwy4uxq3" tvg-name="Al Taee vs Al Najma" tvg-logo="https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80" home-logo="https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80" away-logo="https://img.cltvap.cc/football/team/fde877e452f79f75955ad4e4f326c654.png!w80" group-title="Cola TV" start-time="1797250800",Al Taee vs Al Najma - BLV SPRITE — Giải bóng đá Hạng nhất Ả Rập Xê Út
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
