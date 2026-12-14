@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 15:30:07 14/12/2026
+## Cập nhật lúc: 16:00:10 14/12/2026
 
 #EXTINF:-1 tvg-id="cctv_1622876_angao" tvg-name="PSM Makassar vs Bhayangkara FC" tvg-logo="https://media.chuoichientv.net/media/20260913_083928_2f3084b2.png" home-logo="https://media.chuoichientv.net/media/20260913_083928_2f3084b2.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_140534_c6ee7156.png" group-title="Chuối TV" start-time="1797237000",PSM Makassar vs Bhayangkara FC - Chuối Già [FHD] — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -8,11 +8,11 @@
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cctv_1622877_chuoitay" tvg-name="Pesik Kuningan vs Arema FC" tvg-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" home-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png" group-title="Chuối TV" start-time="1797237000",Pesik Kuningan vs Arema FC - Chuối Tây [HD1] — VĐQG Indonesia
+#EXTINF:-1 tvg-id="cctv_1622877_chuoitay" tvg-name="Pesik Kuningan vs Arema FC" tvg-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" home-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png" group-title="Chuối TV" start-time="1797237000",Pesik Kuningan vs Arema FC - Chuối Tây [FHD] — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1565557_chuoilua" tvg-name="Obolon'-Brovar vs Epitsentr Dunayivtsi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125753_5ad48e1d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125753_5ad48e1d.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125801_9e14a677.png" group-title="Chuối TV" start-time="1797246000",Obolon'-Brovar vs Epitsentr Dunayivtsi - Chuối Lửa [FHD] — Ngoại Hạng Ukraine
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -167,3 +167,13 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om0
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNTg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnRvMGI5YjJyb2JyM3hmMmZuaTByN3U0aQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_jr7owip09zjhgq0" tvg-name="PSIM Yogyakarta vs Arema Malang" tvg-logo="https://img.cltvap.cc/football/team/1a64731cd883e9d734e29a83301ea849.png!w80" home-logo="https://img.cltvap.cc/football/team/1a64731cd883e9d734e29a83301ea849.png!w80" away-logo="https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80" group-title="Cola TV" start-time="1797237000",PSIM Yogyakarta vs Arema Malang - BLV TEPPY — Giải bóng đá Liga 1 Indonesia
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/33860426.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_o17pjioxg1rfy7j" tvg-name="Persita vs Bhayangkara Solo" tvg-logo="https://img.cltvap.cc/football/team/da85ffb03146e72ce9928729dcabda51.png!w80" home-logo="https://img.cltvap.cc/football/team/da85ffb03146e72ce9928729dcabda51.png!w80" away-logo="https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png!w80" group-title="Cola TV" start-time="1797237000",Persita vs Bhayangkara Solo - BLV GIÀ LÀNG — Giải bóng đá Liga 1 Indonesia
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/14830711.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
