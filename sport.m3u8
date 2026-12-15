@@ -1,12 +1,17 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 07:00:05 15/12/2026
+## Cập nhật lúc: 07:30:07 15/12/2026
 
 #EXTINF:-1 tvg-id="cctv_1655319_chuoikem" tvg-name="América W vs Pumas UNAM W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_143651_2226422e.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_143651_2226422e.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_143652_72f0bbb2.png" group-title="Chuối TV" start-time="1797296400",América W vs Pumas UNAM W - Chuối Kem [FHD] — Nữ Mexico
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19713473" tvg-name="Juventus vs Monza" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/juventus-625" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/juventus-625" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/monza-1628" group-title="BiaomTV" start-time="1797277500",Juventus vs Monza - Vịt Nướng — VĐQG Ý
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MTM0NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmtqdW53N2p1MTJxMHY4c2kzaDNwMW95OQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="biaom_19732588" tvg-name="Espanyol vs Celta Vigo" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/espanyol-528" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/espanyol-528" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/celta-de-vigo-36" group-title="BiaomTV" start-time="1797278400",Espanyol vs Celta Vigo - SAPPHIRE — VĐQG Tây Ban Nha
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
