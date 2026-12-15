@@ -1,12 +1,6 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 17:30:05 15/12/2026
-
-#EXTINF:-1 tvg-id="cctv_1648233_chuoichao" tvg-name="Udon Banjan United vs Phitsanulok" tvg-logo="https://media.api-sports.io/football/teams/27279.png" home-logo="https://media.api-sports.io/football/teams/27279.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_132619_2cd0b5b2.png" group-title="Chuối TV" start-time="1797321600",Udon Banjan United vs Phitsanulok - Chuối Chao [FHD] — FA Cup
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+## Cập nhật lúc: 18:00:20 15/12/2026
 
 #EXTINF:-1 tvg-id="cctv_1648229_angao" tvg-name="Phetchaburi vs Khon Kaen United" tvg-logo="https://media.api-sports.io/football/teams/28521.png" home-logo="https://media.api-sports.io/football/teams/28521.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_131736_b7bb6a28.png" group-title="Chuối TV" start-time="1797328800",Phetchaburi vs Khon Kaen United - Chuối Già [FHD] — FA Cup
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -160,3 +154,8 @@ https://cdnhls.xbdbotv.live/live/MTk5MTQzNDc6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnR
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://live05.wecile.app/live/19919577.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_9gklzi50y6msm7x" tvg-name="FC Chanmari vs Gokulam" tvg-logo="https://img.cltvap.cc/football/team/205111004b08c5b99ee531ade038964e.png!w80" home-logo="https://img.cltvap.cc/football/team/205111004b08c5b99ee531ade038964e.png!w80" away-logo="https://img.cltvap.cc/football/team/de93947f56982669438acc9e0dfe8e76.png!w80" group-title="Cola TV" start-time="1797330600",FC Chanmari vs Gokulam - BLV TEPPY — Giải bóng đá hạng nhất Ấn Độ
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/33860426.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
