@@ -1,6 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 22:00:23 21/12/2026
+## Cập nhật lúc: 22:30:18 21/12/2026
+
+#EXTINF:-1 tvg-id="cctv_1639154_chuoisay" tvg-name="Lusail City vs Al-Gharafa" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130841_420a9c5d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130841_420a9c5d.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130845_c31bfe11.png" group-title="Chuối TV" start-time="1797867000",Lusail City vs Al-Gharafa - Chuối Sấy [FHD] — QSL Cup
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1642226_chuoila" tvg-name="Mumbai City vs Inter Kashi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134733_52aceb97.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134733_52aceb97.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134738_ecdb63d3.png" group-title="Chuối TV" start-time="1797861600",Mumbai City vs Inter Kashi - Chuối Lá [FHD] — Indian Super League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -13,12 +19,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://liv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1639154_chuoisay" tvg-name="Lusail City vs Al-Gharafa" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130841_420a9c5d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130841_420a9c5d.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130845_c31bfe11.png" group-title="Chuối TV" start-time="1797867000",Lusail City vs Al-Gharafa - Chuối Sấy [FHD] — QSL Cup
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1603048_chuoilua" tvg-name="Al-Ittihad FC vs Al Shabab" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_fedeacc3.png" group-title="Chuối TV" start-time="1797872400",Al-Ittihad FC vs Al Shabab - Chuối Lửa [FHD] — Saudi Pro League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -116,6 +116,11 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwNDk6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnp
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNDk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnN1NHZ2NTNkY3Rqc3pwcGc2am84N2kzaw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cola_jek33i8wp18a9ko" tvg-name="AlbinoLeffe U20 vs Torino U19" tvg-logo="https://img.cltvap.cc/football/team/63186f06af72c7ae6d53baff9cbfe9c8.png!w80" home-logo="https://img.cltvap.cc/football/team/63186f06af72c7ae6d53baff9cbfe9c8.png!w80" away-logo="https://img.cltvap.cc/football/team/9e8bf3759f711459b127ba5e47736ae2.png!w80" group-title="Cola TV" start-time="1797861600",AlbinoLeffe U20 vs Torino U19 - BLV SAMURAI — Giải vô địch trẻ 1 Ý
+#EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live05.wecile.app/live/07808742.m3u8|Referer=https://colatvttbdh.tv/&Origin=https://colatvttbdh.tv&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cola_zrkn6i464wefwql" tvg-name="Mardin BB vs CLB Pendikspor" tvg-logo="https://img.cltvap.cc/football/team/33e85da76004bba7d123e7749b69e5b2.png!w80" home-logo="https://img.cltvap.cc/football/team/33e85da76004bba7d123e7749b69e5b2.png!w80" away-logo="https://img.cltvap.cc/football/team/9a07394b2cdca16ac436a056d2acd4c9.png!w80" group-title="Cola TV" start-time="1797861600",Mardin BB vs CLB Pendikspor - BLV WARRIOR — Giải Bóng đá Vô địch Quốc gia Thổ Nhĩ Kỳ
 #EXTVLCOPT:http-referrer=https://colatvttbdh.tv/
