@@ -1,6 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 00:00:09 25/12/2026
+## Cập nhật lúc: 00:30:10 25/12/2026
+
+#EXTINF:-1 tvg-id="cctv_1654399_chuoikem" tvg-name="Besiktas vs Eskişehirspor" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125841_74b065d0.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125841_74b065d0.png" away-logo="https://media.api-sports.io/football/teams/3572.png" group-title="Chuối TV" start-time="1798133400",Besiktas vs Eskişehirspor - Chuối Kem [FHD] — Cúp Thổ Nhĩ Kỳ
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1643089_chuoitay" tvg-name="Sharjah FC vs Al Ain" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_76ea33b1.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_76ea33b1.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125815_c1ce473c.png" group-title="Chuối TV" start-time="1798126500",Sharjah FC vs Al Ain - Chuối Tây [FHD] — UAE Pro League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -13,12 +19,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1654399_chuoikem" tvg-name="Besiktas vs Eskişehirspor" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125841_74b065d0.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125841_74b065d0.png" away-logo="https://media.api-sports.io/football/teams/3572.png" group-title="Chuối TV" start-time="1798133400",Besiktas vs Eskişehirspor - Chuối Kem [FHD] — Cúp Thổ Nhĩ Kỳ
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1612317_angao" tvg-name="Ceramica Cleopatra vs Al Ahly" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130129_9aae3cbc.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130129_9aae3cbc.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130128_0f786f98.png" group-title="Chuối TV" start-time="1798135200",Ceramica Cleopatra vs Al Ahly - Chuối Già [FHD] — Ngoại Hạng Ai Cập 
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
