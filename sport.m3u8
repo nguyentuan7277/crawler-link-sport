@@ -1,6 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 19:30:07 27/12/2026
+## Cập nhật lúc: 20:00:09 27/12/2026
+
+#EXTINF:-1 tvg-id="cctv_1601179_chuoinho" tvg-name="Kelantan Red Warrior FC vs Melaka" tvg-logo="https://media.api-sports.io/football/teams/27373.png" home-logo="https://media.api-sports.io/football/teams/27373.png" away-logo="https://media.chuoichientv.net/media/20251224_123105_14c0c4c6.png" group-title="Chuối TV" start-time="1798376400",Kelantan Red Warrior FC vs Melaka - Chuối Nhỏ [HD2] — VĐQG Malaysia
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1598128_chuoichao" tvg-name="Chonburi FC vs Sukhothai FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131737_5298595d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_131737_5298595d.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_c31c0a2f.png" group-title="Chuối TV" start-time="1798369200",Chonburi FC vs Sukhothai FC - Chuối Chao [FHD] — Thai League 1
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -13,12 +19,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://l
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1601179_chuoinho" tvg-name="Kelantan Red Warrior FC vs Melaka" tvg-logo="https://media.api-sports.io/football/teams/27373.png" home-logo="https://media.api-sports.io/football/teams/27373.png" away-logo="https://media.chuoichientv.net/media/20251224_123105_14c0c4c6.png" group-title="Chuối TV" start-time="1798376400",Kelantan Red Warrior FC vs Melaka - Chuối Nhỏ [FHD] — VĐQG Malaysia
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1557528_chuoichao" tvg-name="Coventry vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png" group-title="Chuối TV" start-time="1798380000",Coventry vs Chelsea - Chuối Chao [FHD] — Ngoại Hạng Anh
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
