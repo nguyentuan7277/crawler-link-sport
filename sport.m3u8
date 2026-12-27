@@ -1,18 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 17:30:09 27/12/2026
+## Cập nhật lúc: 18:00:08 27/12/2026
 
-#EXTINF:-1 tvg-id="cctv_1593728_chuoilua" tvg-name="Adelaide United vs Central Coast Mariners" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png" group-title="Chuối TV" start-time="1798362000",Adelaide United vs Central Coast Mariners - Chuối Lửa [FHD] — A-League
+#EXTINF:-1 tvg-id="cctv_1598128_chuoichao" tvg-name="Chonburi FC vs Sukhothai FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131737_5298595d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_131737_5298595d.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_c31c0a2f.png" group-title="Chuối TV" start-time="1798369200",Chonburi FC vs Sukhothai FC - Chuối Chao [HD1] — Thai League 1
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1598128_chuoichao" tvg-name="Chonburi FC vs Sukhothai FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131737_5298595d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_131737_5298595d.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_c31c0a2f.png" group-title="Chuối TV" start-time="1798369200",Chonburi FC vs Sukhothai FC - Chuối Chao [FHD] — Thai League 1
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1622906_chuoila" tvg-name="Persib Bandung vs Pesik Kuningan" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png" away-logo="https://media.chuoichientv.net/media/20261125_084008_28e22947.jpg" group-title="Chuối TV" start-time="1798372800",Persib Bandung vs Pesik Kuningan - Chuối Lá [FHD] — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
