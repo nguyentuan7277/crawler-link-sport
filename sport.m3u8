@@ -1,12 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 17:30:05 28/12/2026
+## Cập nhật lúc: 18:00:05 28/12/2026
 
-#EXTINF:-1 tvg-id="cctv_1648234_chuoichao" tvg-name="Warin Chamrap vs Romklao United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132633_72f0bbb2.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_132633_72f0bbb2.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_132635_72f0bbb2.png" group-title="Chuối TV" start-time="1798455600",Warin Chamrap vs Romklao United - Chuối Chao [FHD] — FA Cup
+#EXTINF:-1 tvg-id="cctv_1648234_chuoichao" tvg-name="Warin Chamrap vs Romklao United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132633_72f0bbb2.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_132633_72f0bbb2.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_132635_72f0bbb2.png" group-title="Chuối TV" start-time="1798455600",Warin Chamrap vs Romklao United - Chuối Chao [HD1] — FA Cup
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1604108_chuoitay" tvg-name="Al Jandal vs Al-Ula" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134014_4b7d1a1d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134014_4b7d1a1d.png" away-logo="https://media.chuoichientv.net/media/20251126_235032_0712526b.png" group-title="Chuối TV" start-time="1798461000",Al Jandal vs Al-Ula - Chuối Tây [FHD] — Hạng Nhất Ả Rập
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -121,6 +121,21 @@ https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://l
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19758773" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="BiaomTV" start-time="1798444800",Sydney vs Macarthur - HÀU NƯỚNG — VĐQG Úc
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnlwaXF2a2x0ZDN5MWxxejJuMTB6OGRzYw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19758773" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="BiaomTV" start-time="1798444800",Sydney vs Macarthur - Vịt Nướng — VĐQG Úc
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnczOHZ2cGZnZWwwb254dTZ6NXpxeXZ0Nw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19758773" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="BiaomTV" start-time="1798444800",Sydney vs Macarthur - Lẩu Ếch — VĐQG Úc
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnE0bTAybm81MjI2bHc3bGJra2E2MXNubw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="biaom_19813632" tvg-name="Borneo vs Madura United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/madura-united-7188" group-title="BiaomTV" start-time="1798459200",Borneo vs Madura United - TIGER — VĐQG Indonesia
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
