@@ -1,12 +1,6 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 21:00:08 28/12/2026
-
-#EXTINF:-1 tvg-id="cctv_1604108_chuoitay" tvg-name="Al Jandal vs Al-Ula" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134014_4b7d1a1d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134014_4b7d1a1d.png" away-logo="https://media.chuoichientv.net/media/20251126_235032_0712526b.png" group-title="Chuối TV" start-time="1798461000",Al Jandal vs Al-Ula - Chuối Tây [FHD] — Hạng Nhất Ả Rập
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+## Cập nhật lúc: 21:30:16 28/12/2026
 
 #EXTINF:-1 tvg-id="cctv_1604110_chuoikem" tvg-name="Al Anwar vs Al-Raed" tvg-logo="https://media.api-sports.io/football/teams/10503.png" home-logo="https://media.api-sports.io/football/teams/10503.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134003_b597a05b.png" group-title="Chuối TV" start-time="1798469400",Al Anwar vs Al-Raed - Chuối Kem [FHD] — Hạng Nhất Ả Rập
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -121,6 +115,12 @@ https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1557540_chuoichao" tvg-name="Everton vs Manchester City" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png" group-title="Chuối TV" start-time="1798575300",Everton vs Manchester City - Chuối Chao [FHD] — Ngoại Hạng Anh
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="biaom_19736719" tvg-name="Marítimo vs Sporting Braga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sporting-braga-884" group-title="BiaomTV" start-time="1798480800",Marítimo vs Sporting Braga - NEM NƯỚNG  — VĐQG Bồ Đào Nha
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
