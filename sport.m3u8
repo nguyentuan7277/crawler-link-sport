@@ -1,6 +1,12 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 19:30:05 29/12/2026
+## Cập nhật lúc: 20:00:15 29/12/2026
+
+#EXTINF:-1 tvg-id="cctv_1649652_chuoinho" tvg-name="Al Arabi vs Al Hussein" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142840_3eda510e.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_142840_3eda510e.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130552_11c3b1f7.png" group-title="Chuối TV" start-time="1798549200",Al Arabi vs Al Hussein - Chuối Nhỏ [FHD] — VĐQG Jordan
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1604111_chuoichao" tvg-name="Al Bukayriyah vs Al Najma" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134012_80dd0a9a.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134012_80dd0a9a.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134013_d72eab98.png" group-title="Chuối TV" start-time="1798547100",Al Bukayriyah vs Al Najma - Chuối Chao [FHD] — Hạng Nhất Ả Rập
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -8,17 +14,17 @@
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="cctv_1604112_chuoilua" tvg-name="Al Akhdoud vs Al Orubah" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134006_71b12424.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134006_71b12424.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134006_a5084e10.png" group-title="Chuối TV" start-time="1798548300",Al Akhdoud vs Al Orubah - Chuối Lửa [FHD] — Hạng Nhất Ả Rập
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="cctv_1643054_chuoikem" tvg-name="Sharjah FC vs Al Nasr" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_76ea33b1.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_76ea33b1.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125820_c575b9b4.png" group-title="Chuối TV" start-time="1798548900",Sharjah FC vs Al Nasr - Chuối Kem [FHD] — UAE Pro League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1649652_chuoinho" tvg-name="Al Arabi vs Al Hussein" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142840_3eda510e.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_142840_3eda510e.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130552_11c3b1f7.png" group-title="Chuối TV" start-time="1798549200",Al Arabi vs Al Hussein - Chuối Nhỏ [FHD] — VĐQG Jordan
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1604113_chuoila" tvg-name="Al Wehda Club vs Jeddah Club" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_740ba6ef.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_740ba6ef.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_3974743e.png" group-title="Chuối TV" start-time="1798557900",Al Wehda Club vs Jeddah Club - Chuối Lá [FHD] — Hạng Nhất Ả Rập
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
