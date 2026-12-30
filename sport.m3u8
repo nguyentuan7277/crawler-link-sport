@@ -1,6 +1,24 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 02:30:08 31/12/2026
+## Cập nhật lúc: 03:00:12 31/12/2026
+
+#EXTINF:-1 tvg-id="cctv_1557537_chuoilua" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="Chuối TV" start-time="1798661700",Aston Villa vs Liverpool - Chuối Lửa [FHD] — Ngoại Hạng Anh
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1557543_chuoila" tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png" group-title="Chuối TV" start-time="1798661700",Ipswich vs Chelsea - Chuối Lá [FHD] — Ngoại Hạng Anh
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1576576_chuoikem" tvg-name="Benfica B vs Sporting CP B" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_143146_77458381.png" group-title="Chuối TV" start-time="1798653600",Benfica B vs Sporting CP B - Chuối Kem [FHD] — Hạng 2 Bồ Đào Nha
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1557541_chuoichao" tvg-name="Fulham vs Arsenal" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png" group-title="Chuối TV" start-time="1798659000",Fulham vs Arsenal - Chuối Chao [FHD] — Ngoại Hạng Anh
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -19,24 +37,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1576576_chuoikem" tvg-name="Benfica B vs Sporting CP B" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_143146_77458381.png" group-title="Chuối TV" start-time="1798653600",Benfica B vs Sporting CP B - Chuối Kem [FHD] — Hạng 2 Bồ Đào Nha
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1557537_chuoilua" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="Chuối TV" start-time="1798661700",Aston Villa vs Liverpool - Chuối Lửa [FHD] — Ngoại Hạng Anh
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1557543_chuoila" tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png" group-title="Chuối TV" start-time="1798661700",Ipswich vs Chelsea - Chuối Lá [FHD] — Ngoại Hạng Anh
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1632147_chuoichao" tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png" group-title="Chuối TV" start-time="1798696200",Central Coast Mariners W vs Melbourne City W - Chuối Chao [FHD] — A-League Women
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -150,3 +150,43 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwMzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm9
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://cdnhls.xbdbotv.live/live/MTk3MjIwMjc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm1mM2R1Zmd6NGNocnhua3Q3dW00aXJkdw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19758770" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="BiaomTV" start-time="1798704000",Central Coast Mariners vs Melbourne City - HÀU NƯỚNG — VĐQG Úc
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm96b3NpZTM0Z3U1MXZ5ZTdicGhydThhMg/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19758770" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="BiaomTV" start-time="1798704000",Central Coast Mariners vs Melbourne City - Vịt Nướng — VĐQG Úc
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmk3Mmt0eTNnZWp4bGhsaHZzanp2cHEzZQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19758770" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="BiaomTV" start-time="1798704000",Central Coast Mariners vs Melbourne City - TÔM CHIÊN — VĐQG Úc
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmQ3YjZvcWQxZjN6bnppajcwNW9hbHl6aA/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19778853" tvg-name="Al Ettifaq vs Al-Fayha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ettifaq-10010" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ettifaq-10010" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/alfayha-17724" group-title="BiaomTV" start-time="1798722600",Al Ettifaq vs Al-Fayha - BIA LẠC ĐÀ — VĐQG Ả Rập Saudi
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NTM6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOnBtMzQ1d3ptZ2hrcm53dXYwM2luaGJzOQ/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19778853" tvg-name="Al Ettifaq vs Al-Fayha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ettifaq-10010" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ettifaq-10010" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/alfayha-17724" group-title="BiaomTV" start-time="1798722600",Al Ettifaq vs Al-Fayha - NEM NƯỚNG  — VĐQG Ả Rập Saudi
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NTM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnFub2ZsaGs0anE2eDByNDk3dXZzMjN0aw/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19778853" tvg-name="Al Ettifaq vs Al-Fayha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ettifaq-10010" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ettifaq-10010" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/alfayha-17724" group-title="BiaomTV" start-time="1798722600",Al Ettifaq vs Al-Fayha - ASAHI — VĐQG Ả Rập Saudi
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NTM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmI3YTRueTNjdXFnaTloa3owN2IxY3VvNg/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19778849" tvg-name="Al Kholood vs Al Hazm" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-kholood-232744" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-kholood-232744" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-hazm-17694" group-title="BiaomTV" start-time="1798729800",Al Kholood vs Al Hazm - TIGER — VĐQG Ả Rập Saudi
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NDk6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnFsY2UyeTJ5aDhucHRlamtidnN4dnMzaA/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="biaom_19778851" tvg-name="Al Ittihad vs Al Taawoun" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ittihad-476" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ittihad-476" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-taawoun-2392" group-title="BiaomTV" start-time="1798736400",Al Ittihad vs Al Taawoun - TÔM CHIÊN — VĐQG Ả Rập Saudi
+#EXTVLCOPT:http-referrer=https://biaomtv18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3Nzg4NTE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmljNzNrNDAzOXR4aTBxN3B1dThnbjg1eg/index.m3u8|Referer=https://biaomtv18.com/&Origin=https://biaomtv18.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
