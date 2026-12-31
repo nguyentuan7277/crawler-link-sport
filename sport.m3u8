@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 09:30:09 31/12/2026
+## Cập nhật lúc: 10:00:05 31/12/2026
 
 #EXTINF:-1 tvg-id="cctv_1632147_chuoichao" tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png" group-title="Chuối TV" start-time="1798694100",Central Coast Mariners W vs Melbourne City W - Chuối Chao [FHD] — A-League Women
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -56,12 +56,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://li
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cctv_992728_chuoilua" tvg-name="Atlanta Hawks vs Milwaukee Bucks" tvg-logo="https://media.chuoichientv.net/media/20251111_181722_d5c215b2.png" home-logo="https://media.chuoichientv.net/media/20251111_181722_d5c215b2.png" away-logo="https://media.chuoichientv.net/media/20251111_180554_4e25e519.png" group-title="Chuối TV" start-time="1798747200",Atlanta Hawks vs Milwaukee Bucks - Chuối Lửa [FHD] — NBA Nhà Nghề Mỹ
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-id="cctv_998441_chuoiminh" tvg-name="Minnesota Timberwolves vs Denver Nuggets" tvg-logo="https://media.chuoichientv.net/media/20251113_163818_39a845aa.png" home-logo="https://media.chuoichientv.net/media/20251113_163818_39a845aa.png" away-logo="https://media.chuoichientv.net/media/20251111_171308_245b484d.png" group-title="Chuối TV" start-time="1798750800",Minnesota Timberwolves vs Denver Nuggets - Chuối Minh [FHD] — NBA Nhà Nghề Mỹ
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -79,6 +73,30 @@ https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://li
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_996358_chuoitay" tvg-name="Mynavi Sendai vs Albirex Niigata W" tvg-logo="https://media.chuoichientv.net/media/20261231_024055_d897f16b.png" home-logo="https://media.chuoichientv.net/media/20261231_024055_d897f16b.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_144234_c354b94d.png" group-title="Chuối TV" start-time="1798765500",Mynavi Sendai vs Albirex Niigata W - Chuối Tây [FHD] — Japanese Women's Empresss Cup
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_993605_chuoilua" tvg-name="Phoenix Suns vs New York Knicks" tvg-logo="https://media.chuoichientv.net/media/20251111_183400_d2019c14.png" home-logo="https://media.chuoichientv.net/media/20251111_183400_d2019c14.png" away-logo="https://media.chuoichientv.net/media/20251111_170937_7895c0dd.png" group-title="Chuối TV" start-time="1798768800",Phoenix Suns vs New York Knicks - Chuối Lửa [FHD] — NBA Nhà Nghề Mỹ
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1593733_chuoila" tvg-name="Auckland vs Adelaide United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_a516ed27.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_a516ed27.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png" group-title="Chuối TV" start-time="1798776000",Auckland vs Adelaide United - Chuối Lá [FHD] — A-League
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="cctv_1667380_chuoikem" tvg-name="Kashima vs Gamba Osaka" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_132412_e5fc55e1.png" group-title="Chuối TV" start-time="1798778700",Kashima vs Gamba Osaka - Chuối Kem [FHD] — Cup Bóng Đá Nhật
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="biaom_19758770" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" home-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" away-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="BiaomTV" start-time="1798704000",Central Coast Mariners vs Melbourne City - HÀU NƯỚNG — VĐQG Úc
 #EXTVLCOPT:http-referrer=https://biaomtv18.com/
