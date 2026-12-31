@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 23:30:07 31/12/2026
+## Cập nhật lúc: 00:00:15 01/01/2027
 
 #EXTINF:-1 tvg-id="cctv_991447_chuoichao" tvg-name="Naft Missan vs Karbala" tvg-logo="https://media.chuoichientv.net/media/20261230_095245_6f3a518c.png" home-logo="https://media.chuoichientv.net/media/20261230_095245_6f3a518c.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_142829_006b57c0.png" group-title="Chuối TV" start-time="1798732800",Naft Missan vs Karbala - Chuối Chao [FHD] — Iraqi League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -8,17 +8,17 @@
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="cctv_1603120_chuoitay" tvg-name="Al-Ittihad FC vs Al Taawon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134003_9cc81345.png" group-title="Chuối TV" start-time="1798736400",Al-Ittihad FC vs Al Taawon - Chuối Tây [FHD] — Saudi Pro League
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="cctv_1603121_chuoikem" tvg-name="Al Kholood vs Al-Hazm" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134007_c7a4bc71.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134007_c7a4bc71.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134009_2a638385.png" group-title="Chuối TV" start-time="1798729800",Al Kholood vs Al-Hazm - Chuối Kem [FHD] — Saudi Pro League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1603120_chuoinho" tvg-name="Al-Ittihad FC vs Al Taawon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_134003_9cc81345.png" group-title="Chuối TV" start-time="1798736400",Al-Ittihad FC vs Al Taawon - Chuối Nhỏ [FHD] — Saudi Pro League
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_993629_chuoiminh" tvg-name="Charlotte Hornets vs San Antonio Spurs" tvg-logo="https://media.chuoichientv.net/media/20251111_180554_d44d3adc.png" home-logo="https://media.chuoichientv.net/media/20251111_180554_d44d3adc.png" away-logo="https://media.chuoichientv.net/media/20251111_181414_2f257a37.png" group-title="Chuối TV" start-time="1798740000",Charlotte Hornets vs San Antonio Spurs - Chuối Minh [FHD] — NBA Nhà Nghề Mỹ
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
