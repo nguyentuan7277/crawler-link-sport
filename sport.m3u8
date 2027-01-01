@@ -1,18 +1,18 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 15:30:07 01/01/2027
+## Cập nhật lúc: 16:00:11 01/01/2027
+
+#EXTINF:-1 tvg-id="cctv_1667388_chuoitay" tvg-name="Mahar United FC vs Yangon United" tvg-logo="https://media.chuoichientv.net/media/20260128_085928_afcd7c99.png" home-logo="https://media.chuoichientv.net/media/20260128_085928_afcd7c99.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125739_21591dc2.png" group-title="Chuối TV" start-time="1798794000",Mahar United FC vs Yangon United - Chuối Tây [HD1] — VĐQG Myanmar
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1593734_chuoichao" tvg-name="Western Sydney Wanderers vs Macarthur" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130438_eb01dea2.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130438_eb01dea2.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_17f12eea.png" group-title="Chuối TV" start-time="1798790400",Western Sydney Wanderers vs Macarthur - Chuối Chao [FHD] — A-League
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1667388_chuoitay" tvg-name="Mahar United FC vs Yangon United" tvg-logo="https://media.chuoichientv.net/media/20260128_085928_afcd7c99.png" home-logo="https://media.chuoichientv.net/media/20260128_085928_afcd7c99.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125739_21591dc2.png" group-title="Chuối TV" start-time="1798794000",Mahar United FC vs Yangon United - Chuối Tây [FHD] — VĐQG Myanmar
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1563376_chuoikem" tvg-name="Millwall vs Wolves" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130849_efc3a3c3.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130849_efc3a3c3.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_9f69a4f1.png" group-title="Chuối TV" start-time="1798806600",Millwall vs Wolves - Chuối Kem [FHD] — Hạng Nhất Anh
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
