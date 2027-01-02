@@ -1,30 +1,24 @@
 #EXTM3U x-tvg-url=""
 ## Playlist Thể Thao Tự Động - Nguồn: Chuối Chiên TV, Gà Vàng TV, BiaomTV, Cola TV
-## Cập nhật lúc: 17:30:14 02/01/2027
+## Cập nhật lúc: 18:00:12 02/01/2027
 
-#EXTINF:-1 tvg-id="cctv_1593736_chuoinho" tvg-name="Sydney vs Brisbane Roar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_411732ef.png" group-title="Chuối TV" start-time="1798879200",Sydney vs Brisbane Roar - Chuối Nhỏ [FHD] — A-League
+#EXTINF:-1 tvg-id="cctv_1645120_chuoichao" tvg-name="Bắc Ninh vs Văn Hiến" tvg-logo="https://media.api-sports.io/football/teams/26601.png" home-logo="https://media.api-sports.io/football/teams/26601.png" away-logo="https://media.api-sports.io/football/teams/26603.png" group-title="Chuối TV" start-time="1798887600",Bắc Ninh vs Văn Hiến - Chuối Chao [HD1] — Cúp Quốc Gia
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cctv_1645120_chuoichao" tvg-name="Bắc Ninh vs Văn Hiến" tvg-logo="https://media.api-sports.io/football/teams/26601.png" home-logo="https://media.api-sports.io/football/teams/26601.png" away-logo="https://media.api-sports.io/football/teams/26603.png" group-title="Chuối TV" start-time="1798887600",Bắc Ninh vs Văn Hiến - Chuối Chao [FHD] — Cúp Quốc Gia
+#EXTINF:-1 tvg-id="cctv_1645123_chuoikem" tvg-name="Nam Dinh vs Xuan Thien Phu Tho" tvg-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" home-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" away-logo="https://media.api-sports.io/football/teams/26745.png" group-title="Chuối TV" start-time="1798887600",Nam Dinh vs Xuan Thien Phu Tho - Chuối Kem [HD1] — Cúp Quốc Gia
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="cctv_1645123_chuoikem" tvg-name="Nam Dinh vs Xuan Thien Phu Tho" tvg-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" home-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" away-logo="https://media.api-sports.io/football/teams/26745.png" group-title="Chuối TV" start-time="1798887600",Nam Dinh vs Xuan Thien Phu Tho - Chuối Kem [FHD] — Cúp Quốc Gia
+#EXTINF:-1 tvg-id="cctv_1645125_chuoitay" tvg-name="Song Lam Nghe An vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" home-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" away-logo="https://media.chuoichientv.net/media/20250817_040457_e299eb36.png" group-title="Chuối TV" start-time="1798887600",Song Lam Nghe An vs PVF-CAND - Chuối Tây [HD1] — Cúp Quốc Gia
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="cctv_1645125_chuoitay" tvg-name="Song Lam Nghe An vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" home-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" away-logo="https://media.chuoichientv.net/media/20250817_040457_e299eb36.png" group-title="Chuối TV" start-time="1798887600",Song Lam Nghe An vs PVF-CAND - Chuối Tây [FHD] — Cúp Quốc Gia
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://live.chuoichien.tv/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"}
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="cctv_1557550_chuoinho" tvg-name="Brighton vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png" home-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png" away-logo="https://media.chuoichientv.net/media/uploads/20250623_125544_6dff7e1a.png" group-title="Chuối TV" start-time="1798893000",Brighton vs Manchester United - Chuối Nhỏ [FHD] — Ngoại Hạng Anh
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
